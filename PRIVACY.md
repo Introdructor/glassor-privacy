@@ -11,11 +11,11 @@ Nothing. Glassor does not collect, store, use or share any personal or device da
 - No account or sign-in
 - No ads
 - No analytics or tracking
-- No permissions requested, including internet access
+- No internet access. The only permission is "set wallpaper", used when you choose to apply one of the included wallpapers
 
 ## What the app does
 
-Glassor shows its icons and hands them to your Android launcher when you apply the pack or pick an icon. To do this it can check whether a supported launcher is installed. That check stays on your device.
+Glassor shows its icons and hands them to your Android launcher when you apply the pack or pick an icon. It also includes wallpapers, stored inside the app, which it sets on your home screen or lock screen only when you ask it to. To do this it can check whether a supported launcher is installed. That check stays on your device.
 
 Your launcher and Google Play have their own privacy policies.
 
